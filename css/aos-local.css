@@ -1,0 +1,134 @@
+/* AOS 動畫庫 - 本地簡化版 */
+[data-aos] {
+    opacity: 0;
+    transition-property: opacity, transform;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* Fade Up */
+[data-aos="fade-up"] {
+    transform: translateY(50px);
+}
+
+[data-aos="fade-up"].aos-animate {
+    transform: translateY(0);
+}
+
+/* Fade Down */
+[data-aos="fade-down"] {
+    transform: translateY(-50px);
+}
+
+[data-aos="fade-down"].aos-animate {
+    transform: translateY(0);
+}
+
+/* Fade Left */
+[data-aos="fade-left"] {
+    transform: translateX(50px);
+}
+
+[data-aos="fade-left"].aos-animate {
+    transform: translateX(0);
+}
+
+/* Fade Right */
+[data-aos="fade-right"] {
+    transform: translateX(-50px);
+}
+
+[data-aos="fade-right"].aos-animate {
+    transform: translateX(0);
+}
+
+/* Zoom In */
+[data-aos="zoom-in"] {
+    transform: scale(0.8);
+}
+
+[data-aos="zoom-in"].aos-animate {
+    transform: scale(1);
+}
+
+/* Zoom Out */
+[data-aos="zoom-out"] {
+    transform: scale(1.2);
+}
+
+[data-aos="zoom-out"].aos-animate {
+    transform: scale(1);
+}
+
+/* Flip Left */
+[data-aos="flip-left"] {
+    transform: perspective(1000px) rotateY(-45deg);
+}
+
+[data-aos="flip-left"].aos-animate {
+    transform: perspective(1000px) rotateY(0);
+}
+
+/* Flip Right */
+[data-aos="flip-right"] {
+    transform: perspective(1000px) rotateY(45deg);
+}
+
+[data-aos="flip-right"].aos-animate {
+    transform: perspective(1000px) rotateY(0);
+}
+
+/* Slide Up */
+[data-aos="slide-up"] {
+    transform: translateY(100%);
+}
+
+[data-aos="slide-up"].aos-animate {
+    transform: translateY(0);
+}
+
+/* 延遲設定 */
+[data-aos][data-aos-delay="100"] {
+    transition-delay: 0.1s;
+}
+
+[data-aos][data-aos-delay="200"] {
+    transition-delay: 0.2s;
+}
+
+[data-aos][data-aos-delay="300"] {
+    transition-delay: 0.3s;
+}
+
+[data-aos][data-aos-delay="400"] {
+    transition-delay: 0.4s;
+}
+
+[data-aos][data-aos-delay="500"] {
+    transition-delay: 0.5s;
+}
+
+[data-aos][data-aos-delay="600"] {
+    transition-delay: 0.6s;
+}
+
+[data-aos][data-aos-delay="700"] {
+    transition-delay: 0.7s;
+}
+
+[data-aos][data-aos-delay="800"] {
+    transition-delay: 0.8s;
+}
+
+[data-aos][data-aos-delay="900"] {
+    transition-delay: 0.9s;
+}
+
+[data-aos][data-aos-delay="1000"] {
+    transition-delay: 1s;
+}
